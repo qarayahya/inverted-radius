@@ -1,0 +1,8 @@
+// Inverted Radius Styles
+.wp-block-group.has-inverted-radius,
+.wp-block-image.has-inverted-radius img,
+.wp-block-cover.has-inverted-radius .wp-block-cover__image-background,
+.wp-block-cover.has-inverted-radius .wp-block-cover__background {
+	mask: var(--mask);
+	mask-repeat: no-repeat;
+}
